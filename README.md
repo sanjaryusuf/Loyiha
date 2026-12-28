@@ -1,11 +1,33 @@
-# README
+# ✨ Loyiha nomi
 
-Bu loyiha turli tajribalar, qaydlar va foydali ma’lumotlarni saqlash uchun yaratilgan. Fayllar vaqt o‘tishi bilan yangilanib boradi.
+> **Kichik g‘oyalar, katta natijalar.**
 
-## Foydalanish
+Ushbu loyiha — tajribalar, qaydlar va foydali materiallar uchun qulay joy. Hamma narsa sodda, tartibli va kerakli paytda topish oson bo‘lishi uchun tuzilgan.
 
-Kerakli faylni ochib, ko‘rsatmalarga amal qiling.
+---
 
-## Eslatma
+## 📁 Papkalar
 
-O‘zgarish kiritishdan oldin muhim fayllarning zaxira nusxasini saqlang.
+| Papka | Ichida |
+|---|---|
+| `docs/` | Qo‘llanmalar va qaydlar |
+| `assets/` | Rasmlar va boshqa materiallar |
+| `src/` | Asosiy fayllar |
+
+## 🚀 Boshlash
+
+1. Loyihani oching.
+2. Kerakli papkani tanlang.
+3. O‘zgarishlarni saqlang va ulashing.
+
+## 📝 Eslatma
+
+Muhim fayllarni yangilashdan oldin zaxira nusxasini saqlab qo‘ying.
+
+---
+
+<div align="center">
+
+**Yaratish • Sinash • Yaxshilash**
+
+</div>
