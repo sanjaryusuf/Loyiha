@@ -1,0 +1,2 @@
+# Loyiha
+Bu yangi loyiha
